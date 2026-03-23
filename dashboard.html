@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <p style="text-align:center; color:#666;">
+  Smart AI system to detect deepfake images & malicious URLs
+</p>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button class="toggle-btn" onclick="toggleDark()">🌙</button>
+<div class="container">
+  <h1>🧠 AI Detection Dashboard</h1>
+  <h3>Welcome, <span id="username"></span></h3>
+
+  <!-- Image Detection -->
+  <div class="card">
+    <h3>🖼️ Deepfake Detection</h3>
+    <input type="file" id="fileInput"><br>
+    <button onclick="checkImage()">Analyze</button>
+    <p id="imageResult"></p>
+  </div>
+
+  <!-- URL Detection -->
+  <div class="card">
+    <h3>🔗 URL Detection</h3>
+    <input type="text" id="urlInput" placeholder="Enter URL"><br>
+    <button onclick="checkURL()">Check</button>
+    <p id="urlResult"></p>
+  </div>
+
+  <!-- History -->
+  <div class="card">
+    <h3>📜 Detection History</h3>
+    <ul id="history"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
